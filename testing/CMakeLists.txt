@@ -5,6 +5,9 @@ project(ECS36BBattleShipHumansOnlyTesting) # make sure to update
 # add new files to the end of this line
 add_executable(${TESTING_NAME}
         test_battleship.cpp
+        ../src/Player.cpp
+        ../src/Player.h
+        ../src/Player.h
 )
 
 
